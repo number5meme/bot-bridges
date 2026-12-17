@@ -1,0 +1,13 @@
+.DS_Store
+node_modules/
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+state/
+.wrangler/
+wrangler.json
+wrangler.jsonc
+!wrangler.example.jsonc
