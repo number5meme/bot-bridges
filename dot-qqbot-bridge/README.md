@@ -76,6 +76,6 @@ Local clean install, build, and 123 tests have passed, including workerd/SQLite 
 
 ## Related projects
 
-- [grokbot-qqbot-bridge](https://github.com/number5meme/grokbot-qqbot-bridge): QQ to a generic HTTP webhook.
-- [grokbot-wechatclaw-bridge](https://github.com/number5meme/grokbot-wechatclaw-bridge): WeChat ClawBot bridge.
-- [grokbot-larkbot-bridge](https://github.com/number5meme/grokbot-larkbot-bridge): Lark bot bridge.
+- [grokbot-qqbot-bridge](../grokbot-qqbot-bridge/): QQ to a generic HTTP webhook.
+- [grokbot-wechatclaw-bridge](../grokbot-wechatclaw-bridge/): WeChat ClawBot bridge.
+- [grokbot-larkbot-bridge](../grokbot-larkbot-bridge/): Lark bot bridge.
